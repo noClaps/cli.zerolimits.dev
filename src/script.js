@@ -1,8 +1,7 @@
 // @ts-check
 
-const directory = await fetch("https://zerolimits.dev/data.json").then((r) =>
-  r.json(),
-);
+// @ts-expect-error
+import directory from "https://zerolimits.dev/data.json" with { type: "json" };
 
 /** @type {string[]} */
 const cmdHistory = [];
